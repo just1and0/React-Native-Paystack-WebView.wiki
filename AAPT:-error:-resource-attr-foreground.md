@@ -1,0 +1,1 @@
+ read more [here](https://github.com/just1and0/React-Native-Paystack-WebView/issues/104)
